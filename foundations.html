@@ -3,18 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page 1 | Inclusive Futures Lab</title>
-  <style>
-    body { font-family: system-ui, sans-serif; font-size: 1.125rem; line-height: 1.65; max-width: 44rem; margin: 0 auto; padding: 1.25rem; color: #12263a; }
-    a { color: #0a6b6f; }
-    :focus-visible { outline: 3px solid #ffc533; outline-offset: 3px; }
-  </style>
+
+  <title>Foundational Work | Inclusive Futures Lab</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <p><a href="index.html">Back to Inclusive Futures Lab home</a></p>
-  <main>
-    <h1>Page 1</h1>
-    <p>This page is coming soon.</p>
+
+  <!-- Header and navigation -->
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="university-logo"
+             src="images/ualbany.png"
+             alt="University at Albany">
+
+        <span>Inclusive Futures Lab</span>
+      </a>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html"><strong>Home</strong></a></li>
+          <li><a href="research.html"><strong>Research</strong></a></li>
+          <li><a href="foundations.html" aria-current="page"><strong>Foundational Work</strong></a></li>
+          <li><a href="publications.html"><strong>Publications</strong></a></li>
+          <li><a href="contacts.html"><strong>Members &amp; Contact</strong></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <h1 class="welcome-title">
+      <span>Our Work</span>
+      <span class="welcome-lab">Foundational Work</span>
+    </h1>
+
+    <div class="wrap">
+      <div class="noticeboard">
+
+        <!-- Introduction on a pinned sheet of paper -->
+        <section aria-labelledby="about-heading">
+          <h2 id="about-heading" class="board-label">About This Work</h2>
+
+          <div class="mission-text pinned">
+            <p>
+              The lab connects disability services research with emerging
+              technology across the whole lifespan, including early
+              intervention, school years, the transition to adulthood,
+              employment and day services, and aging.
+            </p>
+          </div>
+        </section>
+
+        <!-- Four focus areas on pinned cards -->
+        <section aria-labelledby="focus-heading">
+          <h2 id="focus-heading" class="board-label">Core Focus Areas</h2>
+
+          <div class="bio-board">
+            <article class="bio-card">
+              <h3>Assistive and accessible technology</h3>
+              <p>
+                Matching tools such as communication apps and AAC to each
+                person's needs and abilities.
+              </p>
+            </article>
+
+            <article class="bio-card">
+              <h3>Cybersecurity digital literacy</h3>
+              <p>
+                Helping individuals with IDD and their supporters protect
+                personal information and avoid scams.
+              </p>
+            </article>
+
+            <article class="bio-card">
+              <h3>Ethical AI</h3>
+              <p>
+                Responsible, transparent, and person-centered use of AI in
+                support, education, and care.
+              </p>
+            </article>
+
+            <article class="bio-card">
+              <h3>Emerging technology</h3>
+              <p>
+                Evaluating tools such as VR/AR, smart glasses, and wearables
+                for people with IDD.
+              </p>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
   </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="footer-name">Inclusive Futures Lab</p>
+        <p class="footer-university">University at Albany</p>
+      </div>
+
+      <a class="back-to-top" href="#">Back to top ↑</a>
+    </div>
+  </footer>
+
 </body>
 </html>
