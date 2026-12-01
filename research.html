@@ -3,18 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page 1 | Inclusive Futures Lab</title>
-  <style>
-    body { font-family: system-ui, sans-serif; font-size: 1.125rem; line-height: 1.65; max-width: 44rem; margin: 0 auto; padding: 1.25rem; color: #12263a; }
-    a { color: #0a6b6f; }
-    :focus-visible { outline: 3px solid #ffc533; outline-offset: 3px; }
-  </style>
+
+  <title>Research | Inclusive Futures Lab</title>
+
+  <meta name="description" content="Research focus and educational impact of the Inclusive Futures Lab.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <p><a href="index.html">Back to Inclusive Futures Lab home</a></p>
-  <main>
-    <h1>Page 1</h1>
-    <p>This page is coming soon.</p>
+
+  <!-- Header and navigation -->
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="university-logo"
+             src="images/ualbany.png"
+             alt="University at Albany">
+
+        <span>Inclusive Futures Lab</span>
+      </a>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html"><strong>Home</strong></a></li>
+          <li><a href="research.html" aria-current="page"><strong>Research</strong></a></li>
+          <li><a href="foundations.html"><strong>Foundational Work</strong></a></li>
+          <li><a href="publications.html"><strong>Publications</strong></a></li>
+          <li><a href="contacts.html"><strong>Members &amp; Contact</strong></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <h1 class="welcome-title">
+      <span>Research</span>
+      <span class="welcome-lab">Technology that supports people with IDD</span>
+    </h1>
+
+    <div class="wrap">
+
+      <div class="noticeboard">
+
+        <section aria-labelledby="focus-heading">
+          <h2 id="focus-heading" class="board-label">Research Focus</h2>
+
+          <div class="bio-board research-areas">
+
+            <article class="bio-card">
+              <h3>Technology Training for Supporters</h3>
+              <p>Develop practical training for direct support professionals, teachers, families, and other staff who support individuals with IDD, and study how they transfer what they learn to the people they support.</p>
+            </article>
+
+            <article class="bio-card">
+              <h3>Safe Technology Use Across the Lifespan</h3>
+              <p>Design digital literacy and cybersecurity guidance suited to each life stage, from children to older adults with IDD.</p>
+            </article>
+
+            <article class="bio-card">
+              <h3>Ethical AI in Disability Services</h3>
+              <p>Identify guidelines for privacy, consent, and bias when AI is used with people with IDD.</p>
+            </article>
+
+          </div>
+        </section>
+
+        <section aria-labelledby="why-heading">
+          <h2 id="why-heading" class="board-label">Why It Matters</h2>
+
+          <div class="post-it blue research-note">
+            <p>People with IDD and the staff and families who support them often have the least access to technology training, yet face real risks such as scams, loss of privacy, and misuse of AI. The Inclusive Futures Lab builds practical, accessible training so technology can improve independence, communication, and quality of life from birth to death.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="impact-heading">
+          <h2 id="impact-heading" class="board-label">Potential Impact on Education</h2>
+
+          <article class="bio-card research-list">
+            <ul>
+              <li>Teach safe habits such as password and personal information security and scam spotting.</li>
+              <li>Raise awareness of accessible and assistive technologies, including communication apps.</li>
+              <li>Prepare future support professionals and educators to use technology and AI responsibly.</li>
+              <li>Build training that works for staff and families at every stage of a person's life.</li>
+              <li>Foster partnerships between higher education and organizations that serve people with IDD.</li>
+            </ul>
+          </article>
+        </section>
+
+      </div>
+
+    </div>
+
   </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        <span class="footer-name">Inclusive Futures Lab</span><br>
+        <span class="footer-university">University at Albany</span>
+      </p>
+      <a class="back-to-top" href="#">Back to top ↑</a>
+    </div>
+  </footer>
+
 </body>
 </html>
