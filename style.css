@@ -691,3 +691,41 @@ fieldset.field {
         transform: none;
     }
 }
+/* Research page */
+
+/* Space between each card heading and its text */
+.research-areas h3 {
+    margin-bottom: 12px;
+}
+
+/* Wide note and list: centered, with only a slight tilt */
+.post-it.research-note {
+    max-width: 760px;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 28px 28px 24px;
+    font-size: 18px;
+    transform: rotate(-0.5deg);
+}
+
+.bio-card.research-list {
+    max-width: 760px;
+    margin: 0 auto;
+    transform: rotate(0.5deg);
+}
+
+.research-list ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.research-list li + li {
+    margin-top: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .post-it.research-note,
+    .bio-card.research-list {
+        transform: none;
+    }
+}
