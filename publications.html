@@ -3,18 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page 1 | Inclusive Futures Lab</title>
+  <title>Publications | Inclusive Futures Lab</title>
+  <meta name="description" content="Read studies on accessible technology and online safety, and explore presentations by Inclusive Futures Lab director Crystal Jones-Howe.">
+  <link rel="stylesheet" href="style.css">
   <style>
-    body { font-family: system-ui, sans-serif; font-size: 1.125rem; line-height: 1.65; max-width: 44rem; margin: 0 auto; padding: 1.25rem; color: #12263a; }
-    a { color: #0a6b6f; }
-    :focus-visible { outline: 3px solid #ffc533; outline-offset: 3px; }
+    /* Give each citation a full row on smaller screens. */
+    @media (max-width: 750px) {
+      .publication-cards {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
-<body>
-  <p><a href="index.html">Back to Inclusive Futures Lab home</a></p>
-  <main>
-    <h1>Page 1</h1>
-    <p>This page is coming soon.</p>
+<body id="top">
+  <!-- aria-current marks Publications as the open page in the shared header. -->
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="university-logo" src="images/ualbany.png" alt="University at Albany">
+        <span>Inclusive Futures Lab</span>
+      </a>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html"><strong>Home</strong></a></li>
+          <li><a href="research.html"><strong>Research</strong></a></li>
+          <li><a href="foundations.html"><strong>Foundational Work</strong></a></li>
+          <li><a href="publications.html" aria-current="page"><strong>Publications</strong></a></li>
+          <li><a href="contacts.html"><strong>Members &amp; Contact</strong></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1 class="welcome-title">
+        <span>Publications</span>
+        <span class="welcome-lab">Accessible technology and life online</span>
+      </h1>
+
+      <div class="noticeboard">
+        <section aria-labelledby="articles-heading">
+          <h2 class="board-label" id="articles-heading">Highlighted Publications From the Field</h2>
+
+          <!-- Each article gets its own pinned card. -->
+          <div class="bio-board research-areas publication-cards">
+            <article class="bio-card">
+              <h3>Safer Online Lives: Internet Use and Online Experiences of Adults With Intellectual Disabilities—A Survey Study</h3>
+              <p>Paraskevi Triantafyllopoulou et al. (2025)<br>
+                <cite>Journal of Applied Research in Intellectual Disabilities</cite></p>
+              <p>Researchers at the University of Kent asked 115 adults with intellectual disabilities in England about their lives online. Participants used the internet to call friends and family and to shop. Some also reported that strangers had asked for their bank details.</p>
+              <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12042067/">Read the full online safety study</a></p>
+            </article>
+
+            <article class="bio-card">
+              <h3>From access to agency: how assistive and emerging technologies mediate self-determination in autistic adulthood</h3>
+              <p>Izaskun Álvarez-Aguado et al. (2026)<br>
+                <cite>Disability and Rehabilitation: Assistive Technology</cite></p>
+              <p>In interviews, 106 autistic adults in Chile described how they used technology to make everyday decisions. Reminders could help someone plan their day, but too many alerts got in the way. Being able to change settings or turn a feature off mattered.</p>
+              <p><a href="https://repositorio.udla.cl/entities/publication/8d9dec5e-8065-4c2b-b3b9-38b70e8bd47e">Read the assistive technology study abstract</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="director-heading">
+          <h2 class="board-label" id="director-heading">Presentations by Crystal Jones-Howe</h2>
+
+          <!-- The blue note matches the Publications link on the homepage. -->
+          <div class="post-it blue research-note">
+            <article>
+              <h3>UAlbany Showcase (2024)</h3>
+              <p><a href="https://cjoneshowe.com/portfolio/20240430_UA_Showcase/">Enhancing Cybersecurity Awareness and Preparedness in Higher Education Through Gamified Learning Platforms</a></p>
+              <p>This presentation explores whether games can help students and staff remember what they learn in cybersecurity training.</p>
+            </article>
+
+            <hr>
+
+            <article>
+              <h3>New Trends in Informatics Research (2023)</h3>
+              <p><a href="https://cjoneshowe.com/images/2023NTIR.png">Assistive Technology Use for Adults on the Autism Spectrum (poster image)</a></p>
+              <p>Jones-Howe examined user manuals, reviews, and social media posts to understand how well communication apps fit the needs of autistic adults.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="footer-name">Inclusive Futures Lab</p>
+        <p class="footer-university">University at Albany</p>
+      </div>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
